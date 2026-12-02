@@ -5,6 +5,7 @@ import { resumos } from "@/content/resumos";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { ChevronLeft, FileText } from "lucide-react";
+import { MarkdownRenderer } from "@/components/study/MarkdownRenderer";
 
 export const Route = createFileRoute("/resumos")({
   head: () => ({
@@ -61,15 +62,7 @@ function Page() {
         {loading ? (
           <p className="text-muted-foreground">Carregando...</p>
         ) : (
-          <Card>
-            <CardContent className="p-6">
-              <div className="prose prose-sm max-w-none">
-                <pre className="whitespace-pre-wrap font-sans text-sm leading-relaxed">
-                  {content}
-                </pre>
-              </div>
-            </CardContent>
-          </Card>
+          <MarkdownRenderer content={content} />
         )}
       </div>
     );

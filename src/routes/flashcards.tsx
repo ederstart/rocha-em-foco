@@ -8,6 +8,8 @@ import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { CheckCircle2, RotateCcw, Filter } from "lucide-react";
 
+// Componente de Flash Cards interativo - atualizado com melhorias
+
 export const Route = createFileRoute("/flashcards")({
   head: () => ({
     meta: [
