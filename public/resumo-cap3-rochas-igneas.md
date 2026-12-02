@@ -125,12 +125,12 @@ Posições onde as rochas ígneas se consolidam na litosfera.
 
 | Rocha | Índice Coloração | Textura | Minerais | Estrutura | Teor SiO₂ | Jazimento |
 |-------|------------------|---------|----------|-----------|-----------|-----------|
-| Granito Rosa | Leucocrata | Fanerítica | Or, Qz, B | Granular | Ácida (média) | Intrusivo |
-| Granito Cinza | Leucocrata a Mesocrata | Fanerítica | Or, Qz, B | Granular/Porfirítica | Ácida | Intrusivo |
-| Granito Pórfiro | Leuco a Mesocrata | Fanerítica | Or, Pl, Qz, B | Porfirítica | Ácida | Intrusivo |
-| Granito 2 Feldspatos Pórfirítico | Mesocrata a Leucocrata | Fanerítica | Or, Pl, Qz, B | Porfirítica | Ácida | Intrusivo |
-| Pegmatito | Leucocrata | Fanerítica | Or, Qz, T | Pegmatítica | Ácida | Intrusivo |
-| Sienito | Leuco a Mesocrata | Fanerítica | Or, P, Qz | Granular | Intermediária | Intrusivo |
+| Granito Rosa | Leucocrata | Fanerética | Or, Qz, B | Granular | Ácida (média) | Intrusivo |
+| Granito Cinza | Leucocrata a Mesocrata | Fanerética | Or, Qz, B | Granular/Porfirítica | Ácida | Intrusivo |
+| Granito Pórfiro | Leuco a Mesocrata | Fanerética | Or, Pl, Qz, B | Porfirítica | Ácida | Intrusivo |
+| Granito 2 Feldspatos Pórfirítico | Mesocrata a Leucocrata | Fanerética | Or, Pl, Qz, B | Porfirítica | Ácida | Intrusivo |
+| Pegmatito | Leucocrata | Fanerética | Or, Qz, T | Pegmatítica | Ácida | Intrusivo |
+| Sienito | Leuco a Mesocrata | Fanerética | Or, P, Qz | Granular | Intermediária | Intrusivo |
 | Vidro Vulcânico | Melanocrata | Afanítica (vítrea) | Matéria vítrea | Vítrea | Ácida | Extrusivo |
 | Vitrífiro | Melanocrata | Afanítica (vítrea) | Matéria vítrea | Vítrea | Ácida | Extrusivo |
 | Basalto | Melanocrata | Afanítica | Pl, P | Maciça | Básica | Extrusivo |

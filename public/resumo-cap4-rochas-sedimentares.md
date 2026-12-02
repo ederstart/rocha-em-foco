@@ -7,10 +7,10 @@ Rochas sedimentares são formadas a partir da consolidação de material origina
 ### Ciclo Sedimentar (4 fases)
 
 1. **Intemperismo**: desagregação da rocha "mãe" de material compacto para material friável
-   - **Físico**: "quebra" por processos físicos (diferenças de temperatura)
-   - **Químico**: desagregação por reações químicas com soluções aquosas
+   - **Físico**: "quebra", a desagregação das rochas por processos físicos, por exemplo diferenças bruscas de temperaturas
+   - **Químico**: a desagregação ocorre em função de reações químicas entre as rochas e soluções aquosas diversas
 
-2. **Erosão e Transporte**: material friável erodido e transportado (água, vento, gelo)
+2. **Erosão e Transporte**: material friável erodido e transportado (água, vento, principalmente)
    - Em solução (material solúvel)
    - Em suspensão (pequenos fragmentos)
 
@@ -24,7 +24,7 @@ Rochas sedimentares são formadas a partir da consolidação de material origina
 
 - **Clásticas ou Mecânicas**: formadas por fragmentos de outras rochas
 - **Químicas**: formadas por precipitação química
-- **Orgânicas**: formadas por acúmulo de restos de organismos ou atividade biológica
+- **Orgânicas**: formadas pelo acúmulo de restos de organismos ou por atividade biológica
 
 ## 4.2 Principais Propriedades Macroscópicas
 
@@ -32,30 +32,30 @@ Rochas sedimentares são formadas a partir da consolidação de material origina
 
 #### Rochas Clásticas ou Mecânicas
 
-Constituídas por grânulos e cimento (material que dá coesão).
+Constituídas por grânulos e cimento (material que dá coesão as rochas).
 
 **Escala Granulométrica (Sociedade Internacional de Ciência do Solo)**:
 
-- **Rudáceas**: predomina areia com seixos ou cascalhos
+- **Rudáceas**: onde predomina a fração areia com seixos ou cascalhos
   - Exemplos: Conglomerados, Tilitos
 
-- **Arenosas**: predomina areia sem seixos ou cascalhos
+- **Arenosas**: onde predomina a fração areia sem seixos ou cascalhos
   - Exemplo: Arenitos
 
-- **Siltosas**: predomina silte
-  - Exemplo: Siltitos
+- **Siltosas**: onde predomina a fração silte
+  - Exemplo: Silitos
 
-- **Argilosas**: predomina argila
+- **Argilosas**: onde predomina a fração argila
   - Exemplo: Argilitos
 
 #### Rochas Químicas
 
-Textura fina, por vezes sem granulação aparente.
+Textura fina, por vezes sem granulação aparente, formadas por materiais transportados em solução que precipitam para gerar novos minerais.
 - Exemplos: Calcários (calcíticos ou dolomíticos), rochas silicosas e ferruginosas
 
 #### Rochas Orgânicas
 
-Texturas finas ou mais grosseiras.
+Formadas pelo acúmulo de restos de organismos ou por atividade biológica. Podem apresentar texturas finas ou mais grosseiras.
 - Exemplos: Diatomitos, recifes de corais, carvão
 
 ### 4.2.2 Composição Mineralógica

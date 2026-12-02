@@ -56,9 +56,8 @@ Predomínio de **pressão dirigida e temperatura elevada**.
 
 #### C - Metamorfismo Cataclástico
 
-Principal agente: **pressão dirigida**.
+Predomínio de **pressão dirigida**, rochas fraturadas.
 
-- Rochas submetidas a esforços dirigidos → fraturadas
 - Típico de zonas de falhamentos
 - Exemplos: milonitos, cataclasitos
 
@@ -89,7 +88,7 @@ Minerais encontrados nas rochas metamórficas:
 - **Granular Monominerálica**: minerais bem evidentes, mesmo tamanho, ausência de orientação. Ex: mármore branco
 - **Xistosa**: aspecto planar e fissilidade ao longo de planos paralelos (xistosidade). Ex: muscovita xisto, biotita xisto, talco xisto, clorita xisto
 - **Granular**: minerais bem evidentes, mesmo tamanho, sem orientação. Ex: mármores, anfibolitos
-- **Foliação**: estrutura planar devida à ação tectônica, minerais de tamanho reduzido (textura afanítica/subfanerítica). Ex: filitos, ardósias
+- **Foliação**: estrutura planar devida à ação tectônica, minerais de tamanho reduzido (textura afanítica/subfanerética). Ex: filitos, ardósias
 - **Migmatítica**: gnaissificação muito deformada com concentrações irregulares de neossoma (material claro granítico) e paleossoma (material escuro). Ex: migmatitos
 
 ## 5.4 Classificação e Identificação
@@ -104,9 +103,9 @@ Gnáisses, xistos, filitos e quartzitos apresentam basicamente a mesma composiç
 
 | Rocha | Textura | Minerais | Estrutura | Outras Observações |
 |-------|---------|----------|-----------|---------------------|
-| Gnaisse Rosa | Fanerítica | Or, Qz, B | Gnáissica | Ortoclásio rosa |
-| Gnaisse Cinza | Fanerítica | Or, Qz, B | Gnáissica | Ortoclásio cinza |
-| Muscovita Xisto | Fanerítica | M, Qz | Xistosa | Cor branca amarelada por óxido de Fe |
+| Gnaisse Rosa | Fanerética | Or, Qz, B | Gnáissica | Ortoclásio rosa |
+| Gnaisse Cinza | Fanerética | Or, Qz, B | Gnáissica | Ortoclásio cinza |
+| Muscovita Xisto | Fanerética | M, Qz | Xistosa | Cor branca amarelada por óxido de Fe |
 | Filito / Sericita-Xisto | Fanerética a Subfanerética | Minerais micáceos (Cl, S) | Foliação | Esverdeada com minerais micáceos orientados |
 | Ardósia | Afanítica | Argila e Qz | Maciça a foliação fina | Fina, esverdeada, assemelha-se a laminação |
 | Mármore Branco | Fanerética | C | Granular | Rocha cristalina |
