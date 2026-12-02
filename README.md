@@ -1,24 +1,35 @@
 # Rocha Em Foco
 
-Processo formador 
+Plataforma de estudo para a prova de geologia, com base estrita na apostila e imagens das aulas.
 
-Plutônicas ou vulcânicas
+## Recursos de Estudo
 
-Basalticas ou graníticas
+### 📚 Resumos por Capítulo
+- [Capítulo I: Minerais e Rochas](/public/resumo-cap1-minerais-rochas.md) - Distinção entre mineral e rocha, materiais de origem dos solos
+- [Capítulo II: Propriedades Macroscópicas de Minerais](/public/resumo-cap2-propriedades-minerais.md) - Brilho, dureza, clivagem, fratura, hábito, cor, traço, densidade, solubilidade
+- [Capítulo III: Rochas Ígneas](/public/resumo-cap3-rochas-igneas.md) - Classificação, textura, composição mineralógica, teor de sílica, estrutura, modo de jazimento
+- [Capítulo IV: Rochas Sedimentares](/public/resumo-cap4-rochas-sedimentares.md) - Ciclo sedimentar, classificação clástica/química/orgânica, composição e estrutura
+- [Capítulo V: Rochas Metamórficas](/public/resumo-cap5-rochas-metamorficas.md) - Metamorfismo, agentes, tipos, propriedades macroscópicas, classificação
 
-Graníticas
+### 🎴 Flash Cards
+- [Flash Cards Completos](/public/flashcards.md) - Perguntas e respostas rápidas para revisão de todos os capítulos
 
-Tipo de rochas
+### 📝 Questões com Gabarito
+- [Questões com Gabarito](/public/questoes-com-gabarito.md) - 50 questões de múltipla escolha e V/F com gabarito detalhado
 
-Tamanho dos minerais
+### 🖼️ Atlas Visual
+Imagens das aulas disponíveis na pasta `/public/imagens/` - 103 fotos de minerais e rochas para estudo visual
 
-Esfriamento
+## Tópicos Principais
 
-Silicio alumínio e oxigênio
-
-Mais silica mais claro e mais viscoso
-
-Criar uma plataforma de estudo para a prova de geologia sobre esses assuntos, com guia rápido da prova, matriz comparativa interativa, atlas visual com as imagens das aulas, flashcards, resumos bem organizados e simulador de questões com gabarito, com conteúdo estritamente do PDF e das fotos dos slides, sem extrair informações de outras fontes para não ter problema na hora de responder a prova.
+- Processo formador de rochas
+- Rochas plutônicas ou vulcânicas
+- Rochas basálticas ou graníticas
+- Tipo de rochas (ígneas, sedimentares, metamórficas)
+- Tamanho dos minerais (textura/granulação)
+- Esfriamento e modo de jazimento
+- Silício, alumínio e oxigênio
+- Teor de sílica: mais sílica = mais claro e mais viscoso
 
 This project was built with [Lovable](https://lovable.dev).
 
