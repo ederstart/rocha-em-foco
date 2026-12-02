@@ -1,0 +1,51 @@
+// Flashcards: frente = pergunta curta, verso = resposta tirada da apostila ou dos slides.
+export interface Flashcard {
+  deck: "Ígneas" | "Magmas" | "Minerais" | "Sedimentares" | "Metamórficas";
+  front: string;
+  back: string;
+}
+
+export const flashcards: Flashcard[] = [
+  { deck: "Ígneas", front: "Qual é o processo formador das rochas ígneas?", back: "Resfriamento e solidificação de um magma." },
+  { deck: "Ígneas", front: "Como se chama o magma que extravasa na superfície?", back: "Lava." },
+  { deck: "Ígneas", front: "Extrusivas: onde se formam?", back: "Sobre a crosta (superfície). Também chamadas efusivas ou vulcânicas." },
+  { deck: "Ígneas", front: "Intrusivas: onde se formam?", back: "Dentro da crosta. Divididas em hipoabissais e plutônicas." },
+  { deck: "Ígneas", front: "Plutônicas (abissais)", back: "Magma resfria em grandes profundidades, por ascensão lenta. Ex. de ocorrência: batólitos e stocks." },
+  { deck: "Ígneas", front: "Hipoabissais", back: "Profundidades menores, resfriamento mais rápido. Ex.: diques, sills e lacólitos." },
+  { deck: "Ígneas", front: "Por que as vulcânicas são afaníticas?", back: "O magma resfria rapidamente na superfície e não há tempo para o crescimento dos cristais." },
+  { deck: "Ígneas", front: "Afanítica × fanerítica", back: "Afanítica: cristais < 0,5 mm, não vistos a olho nu. Fanerítica: cristais > 0,5 mm, vistos a olho nu." },
+  { deck: "Ígneas", front: "Leucocrata, mesocrata, melanocrata", back: "Predominam minerais claros / proporções similares / predominam minerais escuros." },
+  { deck: "Ígneas", front: "Rocha ácida", back: "SiO₂ > 65%; quartzo médio a alto (> 10%)." },
+  { deck: "Ígneas", front: "Rocha intermediária", back: "SiO₂ entre 52 e 65%; pouco quartzo (< 5%)." },
+  { deck: "Ígneas", front: "Rocha básica", back: "SiO₂ < 52%; sem quartzo." },
+  { deck: "Ígneas", front: "Estrutura porfirítica", back: "Cristais bem desenvolvidos (fenocristais) que se destacam da matriz pelo tamanho e pela cor." },
+  { deck: "Ígneas", front: "Vesicular × amigdaloide", back: "Vesicular: muitas cavidades de gás do resfriamento rápido. Amigdaloide: vesículas preenchidas por minerais (quartzo, zeólitas, calcita...)." },
+  { deck: "Ígneas", front: "Pegmatítica", back: "Cristais grandes, de 1, 2, 5 cm ou mais. Ex.: pegmatito." },
+  { deck: "Ígneas", front: "Basalto", back: "Melanocrata, afanítico, plagioclásio + piroxênio, maciço, básico, extrusivo." },
+  { deck: "Ígneas", front: "Granito", back: "Leucocrata, fanerítico, ortoclásio + quartzo + biotita, granular, ácido, intrusivo." },
+  { deck: "Ígneas", front: "Gabro", back: "Melanocrata, fanerítico, plagioclásio + piroxênio, básico, intrusivo. Ripas de plagioclásio cinza na massa escura." },
+  { deck: "Ígneas", front: "Diabásio", back: "Melanocrata, subfanerítico, básico, intrusivo hipoabissal." },
+  { deck: "Ígneas", front: "Vidro vulcânico (obsidiana)", back: "Estrutura vítrea, ácida, extrusiva, fraturas conchoidais marcantes." },
+  { deck: "Magmas", front: "Magma basáltico", back: "Viscosidade baixa (muito fluido), 50% de sílica, 80% de ocorrência → gabro e basalto." },
+  { deck: "Magmas", front: "Magma andesítico", back: "Viscosidade média, 60% de sílica, 10% de ocorrência → diorito e andesito." },
+  { deck: "Magmas", front: "Magma riolítico", back: "Viscosidade alta (muito pastoso), 70% de sílica, 10% de ocorrência → granito e riolito." },
+  { deck: "Magmas", front: "Mais sílica significa…", back: "Magma mais viscoso e rocha mais clara (ácida, leucocrata)." },
+  { deck: "Magmas", front: "Do que é feito o magma?", back: "Predominam silicatos, seguidos de óxidos e voláteis; a água é o volátil mais importante." },
+  { deck: "Magmas", front: "Pares vulcânica ↔ plutônica", back: "Basalto ↔ gabro; andesito ↔ diorito; riolito ↔ granito; traquito ↔ sienito." },
+  { deck: "Minerais", front: "Espécie mineral", back: "Sólido homogêneo, natural, geralmente inorgânico, composição química definida e estrutura cristalina." },
+  { deck: "Minerais", front: "Mineraloide", back: "Inorgânico sem arranjo interno ordenado. Ex.: vidro vulcânico." },
+  { deck: "Minerais", front: "Rocha", back: "Agregado natural, coerente, multigranular de uma ou mais espécies minerais." },
+  { deck: "Minerais", front: "Limites práticos da escala de Mohs", back: "Unha ≈ 2,8–2,9; lâmina de canivete ≈ 5,5." },
+  { deck: "Minerais", front: "Clivagem em 1, 2 e 3 direções", back: "1: micas, talco. 2: feldspato. 3: calcita, galena. Ausente: quartzo, turmalina." },
+  { deck: "Minerais", front: "Fratura do quartzo", back: "Conchoidal." },
+  { deck: "Minerais", front: "Traço", back: "Cor do pó fino do mineral, obtida riscando porcelana não polida." },
+  { deck: "Minerais", front: "Qual mineral efervesce em HCl diluído a frio?", back: "Calcita (e aragonita). A dolomita só reage aquecida ou pulverizada." },
+  { deck: "Minerais", front: "Ortoclásio ou plagioclásio?", back: "Com quartzo e um só feldspato: ortoclásio. Dois feldspatos: o róseo é ortoclásio. Sem quartzo: plagioclásio." },
+  { deck: "Sedimentares", front: "4 fases do ciclo sedimentar", back: "Intemperismo, erosão e transporte, deposição e consolidação." },
+  { deck: "Sedimentares", front: "Clásticas pela textura", back: "Rudáceas (conglomerado), arenosas (arenito), siltosas (siltito), argilosas (argilito)." },
+  { deck: "Sedimentares", front: "Cimento avermelhado / amarelado / preto", back: "Hematita / goethita / matéria orgânica." },
+  { deck: "Metamórficas", front: "Agentes do metamorfismo", back: "Temperatura, pressão e fluidos quimicamente ativos (os slides acrescentam o tempo)." },
+  { deck: "Metamórficas", front: "Há fusão no metamorfismo?", back: "Não. As transformações ocorrem na fase sólida." },
+  { deck: "Metamórficas", front: "Sequência de grau crescente (slide)", back: "Ardósia → filito → xisto → gnaisse → migmatito." },
+  { deck: "Metamórficas", front: "Metamorfismo de contato", back: "Calor de uma intrusão de magma transforma a rocha encaixante, restrito ao redor da intrusão." },
+];
