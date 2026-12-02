@@ -44,7 +44,10 @@ export function Flashcard({
       </div>
 
       {/* Flashcard */}
-      <div className="relative w-full max-w-2xl h-80">
+      <div
+        className="relative w-full max-w-2xl h-80"
+        style={{ perspective: "1400px" }}
+      >
         <div
           className={`relative w-full h-full cursor-pointer transition-transform duration-500 ${
             isFlipped ? "rotate-y-180" : ""
@@ -54,9 +57,8 @@ export function Flashcard({
         >
           {/* Front */}
           <Card
-            className={`absolute inset-0 flex items-center justify-center p-8 transition-opacity duration-300 ${
-              isFlipped ? "opacity-0 pointer-events-none" : "opacity-100"
-            }`}
+            className="absolute inset-0 flex items-center justify-center p-8 [backface-visibility:hidden] [-webkit-backface-visibility:hidden]"
+            style={{ backfaceVisibility: "hidden" }}
           >
             <CardContent className="text-center">
               <p className="text-sm text-muted-foreground mb-4">Pergunta</p>
@@ -67,9 +69,8 @@ export function Flashcard({
 
           {/* Back */}
           <Card
-            className={`absolute inset-0 flex items-center justify-center p-8 bg-primary text-primary-foreground transition-opacity duration-300 ${
-              !isFlipped ? "opacity-0 pointer-events-none" : "opacity-100"
-            }`}
+            className="absolute inset-0 flex items-center justify-center p-8 bg-primary text-primary-foreground [transform:rotateY(180deg)] [backface-visibility:hidden] [-webkit-backface-visibility:hidden]"
+            style={{ transform: "rotateY(180deg)", backfaceVisibility: "hidden" }}
           >
             <CardContent className="text-center">
               <p className="text-sm opacity-80 mb-4">Resposta</p>
